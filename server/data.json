@@ -1,0 +1,17 @@
+{
+  "businessName": "Mobitech Solution",
+  "businessDescription": "We provide Android development , Ios development , flutter solution",
+  "scheduleTime": "11:03",
+  "channels": [
+    "instagram"
+  ],
+  "facebookPageId": "",
+  "instagramBusinessAccountId": "17841437533679832",
+  "webhookUrl": "http://localhost:5678/webhook/99bba07b-1c69-4137-8c05-5b892438e6f2",
+  "isActive": true,
+  "lastSync": {
+    "timestamp": "2026-12-26T05:33:00.612Z",
+    "status": "Success",
+    "message": "Business context saved successfully"
+  }
+}
